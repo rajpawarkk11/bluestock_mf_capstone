@@ -1,0 +1,8 @@
+Data Quality Summary
+
+1. Loaded all 10 datasets successfully.
+2. No missing AMFI scheme codes.
+3. NAV history covers all schemes.
+4. Categories and risk grades are standardized.
+5. Date columns require datetime conversion during cleaning.
+6. No major structural issues detected.
